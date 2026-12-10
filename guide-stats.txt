@@ -1,184 +1,185 @@
-updated 2026-12-09 13:26 UTC
-channels with listings: 1023 (arabic 90 of 241, english 933 of 1177)
-programmes: 42705
+updated 2026-12-10 04:56 UTC
+channels with listings: 1004 (arabic 92 of 241, english 912 of 1175)
+programmes: 42918
 
-round 0 channels: 1418 sites: 80
-  r0 airtelxstream.in channels=25 programmes=1939 seconds=7
+round 0 channels: 1416 sites: 80
+  r0 airtelxstream.in channels=25 programmes=1945 seconds=8
   r0 aljazeera.com channels=2 programmes=76 seconds=3
-  r0 arirang.com channels=1 programmes=114 seconds=20
-  r0 ayn.om channels=4 programmes=273 seconds=7
-  r0 bein.com channels=3 programmes=158 seconds=3
-  r0 chaines-tv.orange.fr channels=2 programmes=0 seconds=3
-  r0 content.astro.com.my channels=1 programmes=0 seconds=2
-  r0 dens.tv channels=1 programmes=0 seconds=4
-  r0 directv.com.uy channels=1 programmes=35 seconds=2
-  r0 dishtv.in channels=4 programmes=214 seconds=4
-  r0 distro.tv channels=8 programmes=0 seconds=2
-  r0 dstv.com channels=8 programmes=293 seconds=34
-  r0 elcinema.com channels=45 programmes=1120 seconds=322
-  r0 epg.iptvx.one channels=13 programmes=973 seconds=11
-  r0 epgshare01.online channels=137 programmes=812 seconds=58
+  r0 arirang.com channels=1 programmes=115 seconds=22
+  r0 ayn.om channels=4 programmes=288 seconds=8
+  r0 bein.com channels=3 programmes=163 seconds=3
+  r0 chaines-tv.orange.fr channels=2 programmes=0 seconds=4
+  r0 content.astro.com.my channels=1 programmes=0 seconds=4
+  r0 dens.tv channels=1 programmes=0 seconds=22
+  r0 directv.com.uy channels=1 programmes=37 seconds=4
+  r0 dishtv.in channels=4 programmes=207 seconds=18
+  r0 distro.tv channels=8 programmes=0 seconds=3
+  r0 dstv.com channels=8 programmes=295 seconds=34
+  r0 elcinema.com channels=45 programmes=1443 seconds=318
+  r0 epg.iptvx.one channels=13 programmes=571 seconds=13
+  r0 epgshare01.online channels=138 programmes=815 seconds=83
   r0 foxtel.com.au channels=1 programmes=0 seconds=3
   r0 freetv.tv channels=1 programmes=0 seconds=3
-  r0 freeview.co.uk channels=20 programmes=1169 seconds=37
-  r0 galamtv.kz channels=1 programmes=0 seconds=2
-  r0 gatotv.com channels=3 programmes=166 seconds=3
-  r0 gigatv.3bbtv.co.th channels=16 programmes=1388 seconds=5
-  r0 i.mjh.nz channels=548 programmes=16224 seconds=49
-  r0 ipko.tv channels=1 programmes=187 seconds=2
+  r0 freeview.co.uk channels=20 programmes=1174 seconds=74
+  r0 galamtv.kz channels=1 programmes=0 seconds=4
+  r0 gatotv.com channels=3 programmes=171 seconds=2
+  r0 gigatv.3bbtv.co.th channels=16 programmes=1383 seconds=6
+  r0 i.mjh.nz channels=548 programmes=16612 seconds=62
+  r0 ipko.tv channels=1 programmes=187 seconds=3
   r0 m.tv.sms.cz channels=7 programmes=0 seconds=4
-  r0 magticom.ge channels=1 programmes=0 seconds=3
+  r0 magticom.ge channels=1 programmes=0 seconds=4
   r0 maxstream.tv channels=2 programmes=41 seconds=3
-  r0 melita.com channels=4 programmes=568 seconds=3
-  r0 mewatch.sg channels=6 programmes=709 seconds=4
-  r0 mi.tv channels=6 programmes=249 seconds=2
-  r0 mncvision.id channels=1 programmes=100 seconds=9
+  r0 melita.com channels=4 programmes=570 seconds=3
+  r0 mewatch.sg channels=6 programmes=687 seconds=5
+  r0 mi.tv channels=6 programmes=243 seconds=3
+  r0 mncvision.id channels=1 programmes=50 seconds=84
   r0 musor.tv channels=3 programmes=0 seconds=3
-  r0 mytelly.co.uk channels=1 programmes=88 seconds=3
-  r0 mytvsuper.com channels=3 programmes=115 seconds=2
-  r0 neo.io channels=7 programmes=451 seconds=3
-  r0 nowplayer.now.com channels=9 programmes=441 seconds=14
-  r0 nzxmltv.com channels=2 programmes=43 seconds=7
-  r0 ontvtonight.com channels=1 programmes=33 seconds=3
-  r0 osn.com channels=9 programmes=43 seconds=7
-  r0 pickx.be channels=3 programmes=0 seconds=2
-  r0 plex.tv channels=2 programmes=70 seconds=2
-  r0 programacion.tcc.com.uy channels=1 programmes=29 seconds=21
-  r0 programetv.ro channels=14 programmes=1270 seconds=8
-  r0 programtv.onet.pl channels=14 programmes=1251 seconds=68
-  r0 rotana.net channels=1 programmes=0 seconds=8
-  r0 rtmklik.rtm.gov.my channels=4 programmes=293 seconds=3
+  r0 mytelly.co.uk channels=1 programmes=86 seconds=4
+  r0 mytvsuper.com channels=3 programmes=111 seconds=3
+  r0 neo.io channels=7 programmes=451 seconds=4
+  r0 nowplayer.now.com channels=9 programmes=562 seconds=16
+  r0 nzxmltv.com channels=2 programmes=57 seconds=10
+  r0 ontvtonight.com channels=1 programmes=32 seconds=3
+  r0 osn.com channels=9 programmes=120 seconds=8
+  r0 pickx.be channels=3 programmes=0 seconds=3
+  r0 plex.tv channels=2 programmes=74 seconds=3
+  r0 programacion.tcc.com.uy channels=1 programmes=13 seconds=23
+  r0 programetv.ro channels=12 programmes=845 seconds=8
+  r0 programtv.onet.pl channels=14 programmes=1215 seconds=60
+  r0 rotana.net channels=1 programmes=0 seconds=10
+  r0 rtmklik.rtm.gov.my channels=4 programmes=308 seconds=3
   r0 sat.tv channels=105 programmes=0 seconds=636
-  r0 shahid.mbc.net channels=58 programmes=3596 seconds=3
-  r0 siba.com.co channels=1 programmes=59 seconds=2
-  r0 singtel.com channels=1 programmes=84 seconds=2
-  r0 sky.com channels=59 programmes=3422 seconds=8
+  r0 shahid.mbc.net channels=58 programmes=3567 seconds=3
+  r0 siba.com.co channels=1 programmes=58 seconds=3
+  r0 singtel.com channels=1 programmes=86 seconds=3
+  r0 sky.com channels=59 programmes=3474 seconds=7
   r0 streamingtvguides.com channels=1 programmes=0 seconds=2
-  r0 tapdmv.com channels=3 programmes=0 seconds=4
+  r0 tapdmv.com channels=3 programmes=0 seconds=6
   r0 tataplay.com channels=1 programmes=48 seconds=3
-  r0 teliatv.ee channels=1 programmes=0 seconds=3
-  r0 tivie.id channels=1 programmes=78 seconds=5
-  r0 toonamiaftermath.com channels=1 programmes=142 seconds=3
-  r0 turksatkablo.com.tr channels=4 programmes=0 seconds=6
-  r0 tv.blue.ch channels=19 programmes=2333 seconds=4
-  r0 tv.dir.bg channels=3 programmes=502 seconds=30
+  r0 teliatv.ee channels=1 programmes=0 seconds=4
+  r0 tivie.id channels=1 programmes=73 seconds=5
+  r0 toonamiaftermath.com channels=1 programmes=142 seconds=4
+  r0 turksatkablo.com.tr channels=4 programmes=0 seconds=7
+  r0 tv.blue.ch channels=19 programmes=2344 seconds=5
+  r0 tv.dir.bg channels=3 programmes=361 seconds=64
   r0 tv.magenta.at channels=1 programmes=0 seconds=3
   r0 tv.mail.ru channels=1 programmes=0 seconds=3
-  r0 tv.movistar.com.pe channels=1 programmes=232 seconds=3
-  r0 tv.post.lu channels=1 programmes=54 seconds=2
-  r0 tv.sfr.fr channels=5 programmes=70 seconds=4
-  r0 tv24.se channels=1 programmes=83 seconds=11
-  r0 tv2go.t-2.net channels=1 programmes=46 seconds=2
+  r0 tv.movistar.com.pe channels=1 programmes=234 seconds=6
+  r0 tv.post.lu channels=1 programmes=48 seconds=3
+  r0 tv.sfr.fr channels=5 programmes=70 seconds=6
+  r0 tv24.se channels=1 programmes=83 seconds=13
+  r0 tv2go.t-2.net channels=1 programmes=45 seconds=3
   r0 tvcesoir.fr channels=1 programmes=0 seconds=3
-  r0 tvguide.com channels=60 programmes=4264 seconds=54
-  r0 tvguide.myjcom.jp channels=5 programmes=400 seconds=4
-  r0 tvhebdo.com channels=5 programmes=272 seconds=3
+  r0 tvguide.com channels=59 programmes=4087 seconds=51
+  r0 tvguide.myjcom.jp channels=5 programmes=399 seconds=4
+  r0 tvhebdo.com channels=5 programmes=278 seconds=4
   r0 tvmusor.hu channels=3 programmes=0 seconds=3
-  r0 tvpassport.com channels=35 programmes=2115 seconds=6
+  r0 tvpassport.com channels=35 programmes=2089 seconds=7
   r0 tvtv.us channels=51 programmes=0 seconds=2
   r0 vantagetv.ee channels=2 programmes=33 seconds=5
-  r0 vidio.com channels=1 programmes=37 seconds=2
-  r0 visionplus.id channels=1 programmes=28 seconds=3
-  r0 watch.whaletvplus.com channels=14 programmes=0 seconds=3
-  r0 watchyour.tv channels=20 programmes=741 seconds=2
-  r0 wavve.com channels=1 programmes=0 seconds=2
-  r0 xumo.tv channels=3 programmes=49 seconds=2
-round 1 channels: 331 sites: 57
-  r1 bein.com channels=3 programmes=192 seconds=2
-  r1 chada.ma channels=1 programmes=0 seconds=3
-  r1 chaines-tv.orange.fr channels=4 programmes=0 seconds=3
-  r1 cubmu.com channels=1 programmes=0 seconds=5
-  r1 dens.tv channels=1 programmes=0 seconds=3
-  r1 directv.com.uy channels=1 programmes=87 seconds=3
-  r1 distro.tv channels=6 programmes=0 seconds=2
+  r0 vidio.com channels=1 programmes=33 seconds=4
+  r0 visionplus.id channels=1 programmes=27 seconds=3
+  r0 watch.whaletvplus.com channels=14 programmes=0 seconds=4
+  r0 watchyour.tv channels=20 programmes=150 seconds=3
+  r0 wavve.com channels=1 programmes=0 seconds=3
+  r0 xumo.tv channels=3 programmes=52 seconds=2
+round 1 channels: 330 sites: 57
+  r1 bein.com channels=3 programmes=183 seconds=3
+  r1 chada.ma channels=1 programmes=0 seconds=4
+  r1 chaines-tv.orange.fr channels=4 programmes=0 seconds=4
+  r1 cubmu.com channels=1 programmes=0 seconds=6
+  r1 dens.tv channels=1 programmes=0 seconds=22
+  r1 directv.com.uy channels=1 programmes=85 seconds=3
+  r1 distro.tv channels=6 programmes=0 seconds=3
   r1 dsmart.com.tr channels=1 programmes=0 seconds=3
-  r1 elcinema.com channels=3 programmes=126 seconds=24
-  r1 epg.iptvx.one channels=1 programmes=83 seconds=4
-  r1 epgshare01.online channels=49 programmes=347 seconds=21
-  r1 foxtel.com.au channels=2 programmes=92 seconds=86
-  r1 freeview.co.uk channels=5 programmes=355 seconds=50
-  r1 gatotv.com channels=1 programmes=85 seconds=2
-  r1 horizon.tv channels=3 programmes=540 seconds=36
-  r1 i24news.tv channels=1 programmes=51 seconds=2
-  r1 ionplustv.com channels=1 programmes=0 seconds=2
-  r1 melita.com channels=1 programmes=3 seconds=2
-  r1 mi.tv channels=1 programmes=56 seconds=2
-  r1 mujtvprogram.cz channels=1 programmes=64 seconds=3
-  r1 musor.tv channels=4 programmes=0 seconds=2
-  r1 mytelly.co.uk channels=1 programmes=0 seconds=2
-  r1 mytvsuper.com channels=1 programmes=108 seconds=3
-  r1 neo.io channels=2 programmes=184 seconds=2
-  r1 nostv.pt channels=1 programmes=62 seconds=3
-  r1 nowplayer.now.com channels=3 programmes=77 seconds=7
-  r1 nzxmltv.com channels=1 programmes=4 seconds=16
+  r1 elcinema.com channels=3 programmes=157 seconds=25
+  r1 epg.iptvx.one channels=1 programmes=50 seconds=5
+  r1 epgshare01.online channels=49 programmes=337 seconds=32
+  r1 foxtel.com.au channels=2 programmes=64 seconds=142
+  r1 freeview.co.uk channels=4 programmes=500 seconds=50
+  r1 gatotv.com channels=1 programmes=92 seconds=3
+  r1 horizon.tv channels=3 programmes=540 seconds=34
+  r1 i24news.tv channels=1 programmes=49 seconds=3
+  r1 ionplustv.com channels=1 programmes=0 seconds=3
+  r1 melita.com channels=1 programmes=3 seconds=3
+  r1 mi.tv channels=1 programmes=56 seconds=3
+  r1 mujtvprogram.cz channels=1 programmes=65 seconds=3
+  r1 musor.tv channels=4 programmes=0 seconds=3
+  r1 mytelly.co.uk channels=1 programmes=0 seconds=3
+  r1 mytvsuper.com channels=1 programmes=107 seconds=3
+  r1 neo.io channels=2 programmes=190 seconds=4
+  r1 nostv.pt channels=1 programmes=60 seconds=3
+  r1 nowplayer.now.com channels=3 programmes=98 seconds=8
+  r1 nzxmltv.com channels=1 programmes=4 seconds=20
   r1 ontvtonight.com channels=2 programmes=118 seconds=3
-  r1 osn.com channels=3 programmes=0 seconds=7
-  r1 player.ee.co.uk channels=1 programmes=84 seconds=2
-  r1 plex.tv channels=47 programmes=1567 seconds=3
-  r1 pluto.tv channels=52 programmes=2960 seconds=3
-  r1 programme-tv.net channels=1 programmes=36 seconds=3
-  r1 rotana.net channels=1 programmes=0 seconds=8
-  r1 sat.tv channels=19 programmes=0 seconds=118
-  r1 shahid.mbc.net channels=2 programmes=4 seconds=1
-  r1 sky.com channels=9 programmes=467 seconds=4
+  r1 osn.com channels=3 programmes=77 seconds=10
+  r1 player.ee.co.uk channels=1 programmes=84 seconds=4
+  r1 plex.tv channels=44 programmes=1358 seconds=3
+  r1 pluto.tv channels=56 programmes=2433 seconds=4
+  r1 programme-tv.net channels=1 programmes=40 seconds=3
+  r1 rotana.net channels=1 programmes=0 seconds=10
+  r1 sat.tv channels=17 programmes=0 seconds=105
+  r1 shahid.mbc.net channels=2 programmes=4 seconds=2
+  r1 sky.com channels=9 programmes=466 seconds=4
   r1 snrt.ma channels=2 programmes=0 seconds=4
-  r1 startimestv.com channels=1 programmes=35 seconds=3
-  r1 streamingtvguides.com channels=1 programmes=0 seconds=2
+  r1 startimestv.com channels=1 programmes=39 seconds=4
+  r1 streamingtvguides.com channels=1 programmes=0 seconds=3
   r1 tataplay.com channels=2 programmes=144 seconds=3
   r1 teleboy.ch channels=1 programmes=0 seconds=2
-  r1 tv.blue.ch channels=5 programmes=116 seconds=3
-  r1 tv.cctv.com channels=1 programmes=86 seconds=3
+  r1 tv.blue.ch channels=6 programmes=196 seconds=4
+  r1 tv.cctv.com channels=1 programmes=84 seconds=4
   r1 tv.mail.ru channels=1 programmes=0 seconds=3
-  r1 tv.sfr.fr channels=9 programmes=295 seconds=3
-  r1 tvgids.nl channels=1 programmes=163 seconds=3
+  r1 tv.sfr.fr channels=9 programmes=294 seconds=6
+  r1 tvgids.nl channels=1 programmes=83 seconds=23
   r1 tvguide.com channels=1 programmes=60 seconds=6
-  r1 tvireland.ie channels=1 programmes=0 seconds=2
-  r1 tvpassport.com channels=3 programmes=314 seconds=3
-  r1 tvplus.com.tr channels=4 programmes=387 seconds=6
-  r1 tvtv.us channels=2 programmes=0 seconds=2
-  r1 vidio.com channels=1 programmes=0 seconds=3
+  r1 tvireland.ie channels=1 programmes=0 seconds=3
+  r1 tvpassport.com channels=3 programmes=321 seconds=3
+  r1 tvplus.com.tr channels=4 programmes=355 seconds=5
+  r1 tvtv.us channels=3 programmes=0 seconds=3
+  r1 vidio.com channels=1 programmes=0 seconds=4
   r1 watch.whaletvplus.com channels=1 programmes=0 seconds=3
-  r1 webtv.delta.nl channels=1 programmes=73 seconds=9
-  r1 xumo.tv channels=54 programmes=1803 seconds=2
-  r1 zee5.com channels=2 programmes=120 seconds=2
-round 2 channels: 117 sites: 24
-  r2 chaines-tv.orange.fr channels=5 programmes=0 seconds=3
-  r2 dens.tv channels=1 programmes=0 seconds=3
-  r2 distro.tv channels=8 programmes=0 seconds=2
-  r2 epgshare01.online channels=17 programmes=150 seconds=16
-  r2 gatotv.com channels=1 programmes=31 seconds=2
-  r2 m.tv.sms.cz channels=1 programmes=0 seconds=3
-  r2 magticom.ge channels=1 programmes=0 seconds=4
-  r2 melita.com channels=1 programmes=85 seconds=3
-  r2 player.ee.co.uk channels=1 programmes=48 seconds=2
-  r2 plex.tv channels=28 programmes=1797 seconds=3
-  r2 pluto.tv channels=20 programmes=1037 seconds=2
-  r2 programtv.onet.pl channels=1 programmes=43 seconds=18
+  r1 webtv.delta.nl channels=1 programmes=73 seconds=8
+  r1 xumo.tv channels=53 programmes=1725 seconds=4
+  r1 zee5.com channels=2 programmes=143 seconds=4
+round 2 channels: 112 sites: 25
+  r2 chaines-tv.orange.fr channels=5 programmes=0 seconds=4
+  r2 dens.tv channels=1 programmes=0 seconds=22
+  r2 digiturk.com.tr channels=1 programmes=0 seconds=3
+  r2 distro.tv channels=8 programmes=0 seconds=3
+  r2 epgshare01.online channels=14 programmes=150 seconds=23
+  r2 gatotv.com channels=1 programmes=29 seconds=2
+  r2 m.tv.sms.cz channels=1 programmes=0 seconds=4
+  r2 magticom.ge channels=1 programmes=0 seconds=3
+  r2 melita.com channels=1 programmes=88 seconds=3
+  r2 player.ee.co.uk channels=1 programmes=48 seconds=3
+  r2 plex.tv channels=27 programmes=1764 seconds=4
+  r2 pluto.tv channels=21 programmes=794 seconds=3
+  r2 programtv.onet.pl channels=1 programmes=42 seconds=13
   r2 sat.tv channels=1 programmes=0 seconds=8
-  r2 sky.co.nz channels=1 programmes=4 seconds=2
-  r2 sky.com channels=5 programmes=189 seconds=3
+  r2 sky.co.nz channels=1 programmes=4 seconds=3
+  r2 sky.com channels=3 programmes=9 seconds=4
   r2 streamingtvguides.com channels=1 programmes=0 seconds=2
-  r2 tv.blue.ch channels=2 programmes=136 seconds=3
-  r2 tv.sfr.fr channels=5 programmes=169 seconds=5
-  r2 tvpassport.com channels=2 programmes=72 seconds=2
-  r2 tvplus.com.tr channels=1 programmes=232 seconds=4
-  r2 tvprofil.com channels=2 programmes=0 seconds=2
+  r2 tv.blue.ch channels=2 programmes=136 seconds=4
+  r2 tv.sfr.fr channels=4 programmes=108 seconds=4
+  r2 tvpassport.com channels=2 programmes=72 seconds=3
+  r2 tvplus.com.tr channels=1 programmes=230 seconds=4
+  r2 tvprofil.com channels=2 programmes=0 seconds=3
   r2 tvtv.us channels=7 programmes=0 seconds=2
-  r2 vidio.com channels=1 programmes=0 seconds=3
-  r2 watch.whaletvplus.com channels=4 programmes=0 seconds=2
+  r2 vidio.com channels=1 programmes=0 seconds=4
+  r2 watch.whaletvplus.com channels=4 programmes=0 seconds=4
 round 3 channels: 59 sites: 16
-  r3 chaines-tv.orange.fr channels=1 programmes=0 seconds=2
-  r3 cubmu.com channels=1 programmes=0 seconds=12
+  r3 chaines-tv.orange.fr channels=1 programmes=0 seconds=3
+  r3 cubmu.com channels=1 programmes=0 seconds=5
   r3 distro.tv channels=2 programmes=0 seconds=2
-  r3 dstv.com channels=1 programmes=8 seconds=5
-  r3 epg.iptvx.one channels=1 programmes=137 seconds=4
-  r3 epgshare01.online channels=20 programmes=861 seconds=13
-  r3 gatotv.com channels=2 programmes=149 seconds=2
-  r3 osn.com channels=1 programmes=75 seconds=7
-  r3 plex.tv channels=13 programmes=769 seconds=3
-  r3 sat.tv channels=2 programmes=0 seconds=14
-  r3 teleboy.ch channels=2 programmes=0 seconds=2
-  r3 tv.blue.ch channels=1 programmes=66 seconds=2
+  r3 dstv.com channels=1 programmes=8 seconds=9
+  r3 epg.iptvx.one channels=1 programmes=82 seconds=5
+  r3 epgshare01.online channels=21 programmes=531 seconds=18
+  r3 gatotv.com channels=2 programmes=156 seconds=3
+  r3 osn.com channels=1 programmes=74 seconds=8
+  r3 plex.tv channels=14 programmes=812 seconds=3
+  r3 sat.tv channels=1 programmes=0 seconds=9
+  r3 teleboy.ch channels=1 programmes=0 seconds=2
+  r3 tv.blue.ch channels=1 programmes=66 seconds=4
   r3 tv.sfr.fr channels=2 programmes=28 seconds=4
   r3 tvtv.us channels=6 programmes=0 seconds=2
   r3 virgintvgo.virginmedia.com channels=1 programmes=48 seconds=5
