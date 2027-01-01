@@ -1,103 +1,74 @@
 errors by site
-r0-airtelxstream.in: 2x Request failed with status code 404
-r0-aljazeera.com: 1x socket hang up
-r0-ayn.om: 2x Request failed with status code 429
-r0-chaines-tv.orange.fr: 6x socket hang up
 r0-content.astro.com.my: 2x Request failed with status code 403
 r0-dishtv.in: 1x Cannot read properties of null (reading 'token')
 r0-distro.tv: 16x getaddrinfo ENOTFOUND tv.jsrdn.com
+r0-dsmart.com.tr: 2x Request failed with status code 403
 r0-dstv.com: 6x Request failed with status code 404
 r0-epgshare01.online: 70x Request failed with status code 404
+r0-freetv.tv: 2x Request failed with status code 403
 r0-gigatv.3bbtv.co.th: 32x timeout of #ms exceeded
-r0-i.mjh.nz: 10x Request failed with status code 404
-r0-m.tv.sms.cz: 2x write EPROTO 007DB45FB87F#:error:0A#:SSL routines:tls12_check_peer_sigalg:wrong si
+r0-i.mjh.nz: 16x Request failed with status code 404
+r0-m.tv.sms.cz: 2x write EPROTO 004D4C396E7F#:error:0A#:SSL routines:tls12_check_peer_sigalg:wrong si
 r0-magticom.ge: 8x Request failed with status code 500
 r0-maxstream.tv: 2x Request failed with status code 404
-r0-musor.tv: 4x timeout of #ms exceeded
-r0-sat.tv: 162x Request failed with status code 403
-r0-siba.com.co: 2x timeout of #ms exceeded
-r0-startimestv.com: 1x Request failed with status code 502
+r0-musor.tv: 4x Request failed with status code 403
+r0-sat.tv: 167x Request failed with status code 403
 r0-streamingtvguides.com: 2x Request failed with status code 403
-r0-teleboy.ch: 2x Request failed with status code 403
-r0-turksatkablo.com.tr: 6x Request failed with status code 404
 r0-tv.magenta.at: 2x Request failed with status code 403
 r0-tv.mail.ru: 12x Request failed with status code 404
-r0-tvhebdo.com: 1x timeout of #ms exceeded
-r0-tvmusor.hu: 4x Request failed with status code 404
-r0-tvprofil.com: 6x Request failed with status code 403
-r0-tvtv.us: 92x Request failed with status code 404
+r0-tvmusor.hu: 8x Request failed with status code 404
+r0-tvplus.com.tr: 1x Cannot read properties of undefined (reading 'headers')
+r0-tvtv.us: 90x Request failed with status code 404
 r0-watch.whaletvplus.com: 26x Request failed with status code 401
 r0-wavve.com: 2x Client network socket disconnected before secure TLS connection was established
 r1-chada.ma: 2x Request failed with status code 404
-r1-chaines-tv.orange.fr: 8x socket hang up
+r1-chaines-tv.orange.fr: 6x socket hang up
 r1-dens.tv: 2x Request failed with status code 403
 r1-distro.tv: 10x getaddrinfo ENOTFOUND tv.jsrdn.com
-r1-epgshare01.online: 48x Request failed with status code 404
-r1-m.tv.sms.cz: 4x write EPROTO 007DEE7AA87F#:error:0A#:SSL routines:tls12_check_peer_sigalg:wrong si
+r1-epgshare01.online: 46x Request failed with status code 404
+r1-m.tv.sms.cz: 4x write EPROTO 00DD4E#F#:error:0A#:SSL routines:tls12_check_peer_sigalg:wrong si
 r1-magticom.ge: 2x Request failed with status code 500
-r1-musor.tv: 2x timeout of #ms exceeded
+r1-musor.tv: 6x Request failed with status code 403
 r1-mytelly.co.uk: 2x Request failed with status code 404
 r1-plex.tv: 6x Request failed with status code 404
 r1-pluto.tv: 4x Request failed with status code 404
-r1-sat.tv: 31x Request failed with status code 403
-r1-siba.com.co: 2x timeout of #ms exceeded
+r1-sat.tv: 33x Request failed with status code 403
 r1-snrt.ma: 4x Request failed with status code 403
 r1-streamingtvguides.com: 4x Request failed with status code 403
 r1-teleboy.ch: 2x Request failed with status code 403
 r1-tv.mail.ru: 4x Request failed with status code 404
 r1-tvireland.ie: 2x Request failed with status code 404
-r1-tvmusor.hu: 4x Request failed with status code 404
-r1-tvplus.com.tr: 4x Cannot read properties of undefined (reading 'headers')
+r1-tvplus.com.tr: 1x Cannot read properties of undefined (reading 'headers')
 r1-tvtv.us: 6x Request failed with status code 404
 r1-watch.whaletvplus.com: 2x Request failed with status code 401
-r2-chaines-tv.orange.fr: 7x socket hang up; 1x read ECONNRESET
-r2-dens.tv: 2x Request failed with status code 403
+r2-chaines-tv.orange.fr: 8x socket hang up; 2x read ECONNRESET
 r2-distro.tv: 16x getaddrinfo ENOTFOUND tv.jsrdn.com
-r2-epgshare01.online: 14x Request failed with status code 404
-r2-m.tv.sms.cz: 2x write EPROTO 00EDCBB7DE7F#:error:0A#:SSL routines:tls12_check_peer_sigalg:wrong si
-r2-magticom.ge: 2x Request failed with status code 500
-r2-musor.tv: 4x timeout of #ms exceeded
-r2-pluto.tv: 2x Request failed with status code 404
-r2-sat.tv: 6x Request failed with status code 403
-r2-siba.com.co: 2x timeout of #ms exceeded
-r2-turksatkablo.com.tr: 2x Request failed with status code 404
-r2-tvprofil.com: 2x Request failed with status code 403
+r2-epgshare01.online: 16x Request failed with status code 404
+r2-m.tv.sms.cz: 2x write EPROTO 004DF3E25B7F#:error:0A#:SSL routines:tls12_check_peer_sigalg:wrong si
+r2-sat.tv: 4x Request failed with status code 403
+r2-tvprofil.com: 4x Request failed with status code 403
 r2-tvtv.us: 14x Request failed with status code 404
 r2-vidio.com: 2x Request failed with status code 404
-r2-watch.whaletvplus.com: 6x Request failed with status code 401
+r2-watch.whaletvplus.com: 4x Request failed with status code 401
 r3-chaines-tv.orange.fr: 2x socket hang up
 r3-distro.tv: 4x getaddrinfo ENOTFOUND tv.jsrdn.com
 r3-epgshare01.online: 6x Request failed with status code 404
 r3-sat.tv: 2x Request failed with status code 403
 r3-teleboy.ch: 2x Request failed with status code 403
-r3-tvtv.us: 14x Request failed with status code 404
-r3-watch.whaletvplus.com: 6x Request failed with status code 401
-
-== r0 chaines-tv.orange.fr (3 channels)
-[info]   [2/6] chaines-tv.orange.fr (fr) - en:iqraaafricaeurope.sa - Jan 1, 2027 (0 programs)
-[info]     ERR: socket hang up
-[info]   [3/6] chaines-tv.orange.fr (fr) - en:crtv.cm - Jan 2, 2027 (0 programs)
-[info]     ERR: socket hang up
-[info]   [4/6] chaines-tv.orange.fr (fr) - en:tv2.dz - Jan 2, 2027 (0 programs)
-[info]     ERR: socket hang up
-[info]   [5/6] chaines-tv.orange.fr (fr) - en:crtv.cm - Jan 1, 2027 (0 programs)
-[info]     ERR: socket hang up
-[info]   [6/6] chaines-tv.orange.fr (fr) - en:iqraaafricaeurope.sa - Jan 2, 2027 (0 programs)
-[info]     ERR: socket hang up
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-chaines-tv.orange.fr.xml"...
-[success]   done in 00h 00m 00s
+r3-tvtv.us: 12x Request failed with status code 404
+r3-watch.whaletvplus.com: 4x Request failed with status code 401
 
 == r0 clickthecity.com (3 channels)
 [info] found 3 channel(s)
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/6] clickthecity.com (en) - en:gmatv.ph - Jan 1, 2027 (0 programs)
-[info]   [2/6] clickthecity.com (en) - en:myx.ph - Jan 2, 2027 (0 programs)
-[info]   [3/6] clickthecity.com (en) - en:pbo.ph - Jan 1, 2027 (0 programs)
-[info]   [4/6] clickthecity.com (en) - en:gmatv.ph - Jan 2, 2027 (0 programs)
+[info]   [1/6] clickthecity.com (en) - en:myx.ph - Jan 1, 2027 (0 programs)
+[info]   [2/6] clickthecity.com (en) - en:gmatv.ph - Jan 2, 2027 (0 programs)
+[info]   [3/6] clickthecity.com (en) - en:myx.ph - Jan 2, 2027 (0 programs)
+[info]   [4/6] clickthecity.com (en) - en:gmatv.ph - Jan 1, 2027 (0 programs)
 [info]   [5/6] clickthecity.com (en) - en:pbo.ph - Jan 2, 2027 (0 programs)
-[info]   [6/6] clickthecity.com (en) - en:myx.ph - Jan 1, 2027 (0 programs)
+[info]   [6/6] clickthecity.com (en) - en:pbo.ph - Jan 1, 2027 (0 programs)
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-clickthecity.com.xml"...
 [success]   done in 00h 00m 00s
 
@@ -110,13 +81,13 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] cubmu.com (id) - en:superyachttv.mc - Jan 1, 2027 (0 programs)
-[info]   [2/2] cubmu.com (id) - en:superyachttv.mc - Jan 2, 2027 (0 programs)
+[info]   [1/2] cubmu.com (id) - en:superyachttv.mc - Jan 2, 2027 (0 programs)
+[info]   [2/2] cubmu.com (id) - en:superyachttv.mc - Jan 1, 2027 (0 programs)
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-cubmu.com.xml"...
 [success]   done in 00h 00m 02s
 
 == r0 distro.tv (8 channels)
-[info]   [12/16] distro.tv (en) - en:rvtv.us - Jan 2, 2027 (0 programs)
+[info]   [12/16] distro.tv (en) - en:rvtv.us - Jan 1, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
 [info]   [13/16] distro.tv (en) - en:schwabnetwork.us - Jan 1, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
@@ -129,6 +100,20 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-distro.tv.xml"...
 [success]   done in 00h 00m 00s
 
+== r0 dsmart.com.tr (1 channels)
+[info] starting...
+[info] loading channels...
+[info] found 1 channel(s)
+[info] loading api data...
+[info] creating queue...
+[info] run:
+[info]   [1/2] dsmart.com.tr (tr) - en:minikago.tr - Jan 1, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   [2/2] dsmart.com.tr (tr) - en:minikago.tr - Jan 2, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-dsmart.com.tr.xml"...
+[success]   done in 00h 00m 00s
+
 == r0 foxtel.com.au (1 channels)
 > node -r @swc-node/register scripts/commands/epg/grab.ts --channels=/home/runner/work/qanawati-guide/qanawati-guide/lists0/foxtel.com.au.channels.xml --output=/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-foxtel.com.au.xml --da
 
@@ -138,9 +123,23 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] foxtel.com.au (en) - en:expochannel.au - Jan 1, 2027 (0 programs)
-[info]   [2/2] foxtel.com.au (en) - en:expochannel.au - Jan 2, 2027 (0 programs)
+[info]   [1/2] foxtel.com.au (en) - en:expochannel.au - Jan 2, 2027 (0 programs)
+[info]   [2/2] foxtel.com.au (en) - en:expochannel.au - Jan 1, 2027 (0 programs)
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-foxtel.com.au.xml"...
+[success]   done in 00h 00m 02s
+
+== r0 freetv.tv (1 channels)
+[info] starting...
+[info] loading channels...
+[info] found 1 channel(s)
+[info] loading api data...
+[info] creating queue...
+[info] run:
+[info]   [1/2] freetv.tv (ar) - ar:makan33.il - Jan 2, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   [2/2] freetv.tv (ar) - ar:makan33.il - Jan 1, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-freetv.tv.xml"...
 [success]   done in 00h 00m 00s
 
 == r0 gigatv.3bbtv.co.th (16 channels)
@@ -163,55 +162,55 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] creating queue...
 [info] run:
 [info]   [1/2] m.tv.sms.cz (en) - en:rtgtv.ru - Jan 2, 2027 (0 programs)
-[info]     ERR: write EPROTO 007DB45FB87F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
+[info]     ERR: write EPROTO 004D4C396E7F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
 
 [info]   [2/2] m.tv.sms.cz (en) - en:rtgtv.ru - Jan 1, 2027 (0 programs)
-[info]     ERR: write EPROTO 007DB45FB87F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
+[info]     ERR: write EPROTO 004D4C396E7F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
 
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-m.tv.sms.cz.xml"...
 [success]   done in 00h 00m 00s
 
 == r0 magticom.ge (4 channels)
-[info]   [4/8] magticom.ge (en) - en:fashionbox.nl - Jan 1, 2027 (0 programs)
+[info]   [4/8] magticom.ge (ru) - en:a1.ru - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 500
-[info]   [5/8] magticom.ge (ru) - en:a1.ru - Jan 2, 2027 (0 programs)
+[info]   [5/8] magticom.ge (en) - en:fashionbox.nl - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 500
-[info]   [6/8] magticom.ge (ru) - en:a1.ru - Jan 1, 2027 (0 programs)
+[info]   [6/8] magticom.ge (en) - en:fashionbox.nl - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 500
-[info]   [7/8] magticom.ge (ka) - en:setantasportsplusgeorgia.ge - Jan 1, 2027 (0 programs)
+[info]   [7/8] magticom.ge (ka) - en:setantasportsplusgeorgia.ge - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 500
-[info]   [8/8] magticom.ge (ka) - en:setantasportsplusgeorgia.ge - Jan 2, 2027 (0 programs)
+[info]   [8/8] magticom.ge (ka) - en:setantasportsplusgeorgia.ge - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 500
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-magticom.ge.xml"...
-[success]   done in 00h 00m 01s
-
-== r0 meuguia.tv (1 channels)
-> node -r @swc-node/register scripts/commands/epg/grab.ts --channels=/home/runner/work/qanawati-guide/qanawati-guide/lists0/meuguia.tv.channels.xml --output=/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-meuguia.tv.xml --days=2 -
-
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/2] meuguia.tv (pt) - en:tntserieslatinamerica.us - Jan 2, 2027 (0 programs)
-[info]   [2/2] meuguia.tv (pt) - en:tntserieslatinamerica.us - Jan 1, 2027 (0 programs)
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-meuguia.tv.xml"...
-[success]   done in 00h 00m 00s
+[success]   done in 00h 00m 02s
 
 == r0 musor.tv (2 channels)
 [info] creating queue...
 [info] run:
-[info]   [1/4] musor.tv (hu) - en:investigationdiscovery.hu - Jan 1, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   [2/4] musor.tv (hu) - en:investigationdiscovery.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
+[info]   [1/4] musor.tv (hu) - en:investigationdiscovery.hu - Jan 2, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   [2/4] musor.tv (hu) - en:investigationdiscovery.hu - Jan 1, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
 [info]   [3/4] musor.tv (hu) - en:tlc.hu - Jan 1, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
+[info]     ERR: Request failed with status code 403
 [info]   [4/4] musor.tv (hu) - en:tlc.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
+[info]     ERR: Request failed with status code 403
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-musor.tv.xml"...
-[success]   done in 00h 00m 20s
+[success]   done in 00h 00m 01s
+
+== r0 osn.com (11 channels)
+[info]   [13/22] osn.com (ar) - ar:skynewsarabia.ae - Jan 1, 2027 (0 programs)
+[info]   [14/22] osn.com (ar) - ar:skynewsarabia.ae - Jan 2, 2027 (0 programs)
+[info]   [15/22] osn.com (en) - en:nickelodeonarabia.ae - Jan 1, 2027 (0 programs)
+[info]   [16/22] osn.com (en) - en:nickelodeonarabia.ae - Jan 2, 2027 (0 programs)
+[info]   [17/22] osn.com (en) - en:nickjrarabia.ae - Jan 1, 2027 (0 programs)
+[info]   [18/22] osn.com (en) - en:nickjrarabia.ae - Jan 2, 2027 (0 programs)
+[info]   [19/22] osn.com (en) - en:nicktoonsarabia.ae - Jan 1, 2027 (0 programs)
+[info]   [20/22] osn.com (en) - en:nicktoonsarabia.ae - Jan 2, 2027 (0 programs)
+[info]   [21/22] osn.com (ar) - ar:alarabytv.qa - Jan 1, 2027 (0 programs)
+[info]   [22/22] osn.com (ar) - ar:alarabytv.qa - Jan 2, 2027 (0 programs)
+[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-osn.com.xml"...
+[success]   done in 00h 00m 37s
 
 == r0 rotana.net (1 channels)
 > node -r @swc-node/register scripts/commands/epg/grab.ts --channels=/home/runner/work/qanawati-guide/qanawati-guide/lists0/rotana.net.channels.xml --output=/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-rotana.net.xml --days=2 -
@@ -227,33 +226,19 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-rotana.net.xml"...
 [success]   done in 00h 00m 06s
 
-== r0 sat.tv (101 channels)
-[info]   [198/202] sat.tv (en) - en:bahraininternational.bh - Jan 2, 2027 (0 programs)
+== r0 sat.tv (104 channels)
+[info]   [204/208] sat.tv (en) - en:mbcaction.ae - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [199/202] sat.tv (ar) - en:ktv2.kw - Jan 1, 2027 (0 programs)
+[info]   [205/208] sat.tv (en) - en:mbcfm.ae - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [200/202] sat.tv (ar) - en:ktv2.kw - Jan 2, 2027 (0 programs)
+[info]   [206/208] sat.tv (en) - en:mbcfm.ae - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [201/202] sat.tv (en) - en:presstv.ir - Jan 1, 2027 (0 programs)
+[info]   [207/208] sat.tv (en) - en:presstv.ir - Jan 1, 2027 (0 programs)
+[info]   [207/208] sat.tv (en) - en:presstv.ir - Jan 1, 2027 (0 programs)
+[info]   [208/208] sat.tv (en) - en:presstv.ir - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [202/202] sat.tv (en) - en:presstv.ir - Jan 2, 2027 (0 programs)
-[info]   [202/202] sat.tv (en) - en:presstv.ir - Jan 2, 2027 (0 programs)
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-sat.tv.xml"...
-[success]   done in 00h 10m 08s
-
-== r0 siba.com.co (1 channels)
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/2] siba.com.co (es) - en:discoverychannellatinamerica.us - Jan 1, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   [2/2] siba.com.co (es) - en:discoverychannellatinamerica.us - Jan 2, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-siba.com.co.xml"...
-[success]   done in 00h 00m 20s
+[success]   done in 00h 10m 27s
 
 == r0 streamingtvguides.com (1 channels)
 [info] starting...
@@ -262,9 +247,9 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] streamingtvguides.com (en) - ar:arabicatv.lb - Jan 2, 2027 (0 programs)
+[info]   [1/2] streamingtvguides.com (en) - ar:arabicatv.lb - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [2/2] streamingtvguides.com (en) - ar:arabicatv.lb - Jan 1, 2027 (0 programs)
+[info]   [2/2] streamingtvguides.com (en) - ar:arabicatv.lb - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-streamingtvguides.com.xml"...
 [success]   done in 00h 00m 00s
@@ -297,34 +282,6 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-tapdmv.com.xml"...
 [success]   done in 00h 00m 01s
 
-== r0 teleboy.ch (1 channels)
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/2] teleboy.ch (fr) - en:tfx.fr - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 403
-[info]   [2/2] teleboy.ch (fr) - en:tfx.fr - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 403
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-teleboy.ch.xml"...
-[success]   done in 00h 00m 00s
-
-== r0 turksatkablo.com.tr (3 channels)
-[info]   [2/6] turksatkablo.com.tr (tr) - en:fbtv.tr - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   [3/6] turksatkablo.com.tr (tr) - en:minikago.tr - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   [4/6] turksatkablo.com.tr (tr) - ar:trtarabi.tr - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   [5/6] turksatkablo.com.tr (tr) - en:fbtv.tr - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   [6/6] turksatkablo.com.tr (tr) - en:minikago.tr - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-turksatkablo.com.tr.xml"...
-[success]   done in 00h 00m 01s
-
 == r0 tv.magenta.at (1 channels)
 [info] starting...
 [info] loading channels...
@@ -332,82 +289,68 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] tv.magenta.at (de) - en:nickelodeon.de - Jan 2, 2027 (0 programs)
+[info]   [1/2] tv.magenta.at (de) - en:nickelodeon.de - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [2/2] tv.magenta.at (de) - en:nickelodeon.de - Jan 1, 2027 (0 programs)
+[info]   [2/2] tv.magenta.at (de) - en:nickelodeon.de - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-tv.magenta.at.xml"...
 [success]   done in 00h 00m 00s
 
 == r0 tv.mail.ru (6 channels)
-    data: ''
-  },
-  status: 404
-}
-[info]   [10/12] tv.mail.ru (ru) - en:angeltv.in - Jan 1, 2027 (0 programs)
+[info]   [8/12] tv.mail.ru (ru) - en:mmatvcom.ru - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [11/12] tv.mail.ru (ru) - en:belarus24.by - Jan 2, 2027 (0 programs)
+[info]   [9/12] tv.mail.ru (ru) - en:okhotairybalka.ru - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [12/12] tv.mail.ru (ru) - en:clubbingtv.us - Jan 2, 2027 (0 programs)
+[info]   [10/12] tv.mail.ru (ru) - en:mmatvcom.ru - Jan 1, 2027 (0 programs)
+[info]     ERR: Request failed with status code 404
+[info]   [11/12] tv.mail.ru (ru) - en:clubbingtv.us - Jan 1, 2027 (0 programs)
+[info]     ERR: Request failed with status code 404
+[info]   [12/12] tv.mail.ru (ru) - en:okhotairybalka.ru - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-tv.mail.ru.xml"...
-[success]   done in 00h 00m 01s
+[success]   done in 00h 00m 02s
 
-== r0 tvmusor.hu (2 channels)
-[info] creating queue...
-[info] run:
-[info]   [1/4] tvmusor.hu (hu) - en:viasat2.hu - Jan 2, 2027 (0 programs)
+== r0 tvmusor.hu (4 channels)
+[info]   [4/8] tvmusor.hu (hu) - en:viasat2.hu - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [2/4] tvmusor.hu (en) - en:discoveryscience.us - Jan 1, 2027 (0 programs)
+[info]   [5/8] tvmusor.hu (hu) - en:viasat3.hu - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [3/4] tvmusor.hu (en) - en:discoveryscience.us - Jan 2, 2027 (0 programs)
+[info]   [6/8] tvmusor.hu (en) - en:discoveryscience.us - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [4/4] tvmusor.hu (hu) - en:viasat2.hu - Jan 1, 2027 (0 programs)
+[info]   [7/8] tvmusor.hu (hu) - en:viasat6.hu - Jan 1, 2027 (0 programs)
+[info]     ERR: Request failed with status code 404
+[info]   [8/8] tvmusor.hu (hu) - en:viasat6.hu - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-tvmusor.hu.xml"...
-[success]   done in 00h 00m 00s
+[success]   done in 00h 00m 02s
 
-== r0 tvprofil.com (3 channels)
-[info]   [2/6] tvprofil.com (hr) - en:sorozatplus.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 403
-[info]   [3/6] tvprofil.com (hr) - en:sorozatplus.hu - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 403
-[info]   [4/6] tvprofil.com (hr) - en:viasat3.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 403
-[info]   [5/6] tvprofil.com (hr) - en:viasat3.hu - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 403
-[info]   [6/6] tvprofil.com (hr) - en:viasat6.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 403
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-tvprofil.com.xml"...
-[success]   done in 00h 00m 00s
-
-== r0 tvtv.us (46 channels)
-[info]   [88/92] tvtv.us (en) - en:willow.us - Jan 2, 2027 (0 programs)
+== r0 tvtv.us (45 channels)
+[info]   [86/90] tvtv.us (en) - en:vsin.us - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [89/92] tvtv.us (en) - en:worldharvesttv.us - Jan 1, 2027 (0 programs)
+[info]   [87/90] tvtv.us (en) - en:vsin.us - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [90/92] tvtv.us (en) - en:worldharvesttv.us - Jan 2, 2027 (0 programs)
+[info]   [88/90] tvtv.us (en) - en:worldharvesttv.us - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [91/92] tvtv.us (en) - en:willow.us - Jan 1, 2027 (0 programs)
+[info]   [89/90] tvtv.us (en) - en:thecountrynetwork.us - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [92/92] tvtv.us (en) - en:telehit.mx - Jan 2, 2027 (0 programs)
+[info]   [90/90] tvtv.us (en) - en:worldharvesttv.us - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-tvtv.us.xml"...
 [success]   done in 00h 00m 00s
 
 == r0 watch.whaletvplus.com (13 channels)
-[info]   [22/26] watch.whaletvplus.com (en) - en:tracesportstars.fr - Jan 2, 2027 (0 programs)
+[info]   [22/26] watch.whaletvplus.com (en) - en:inwild.nl - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
 [info]   [23/26] watch.whaletvplus.com (en) - en:tracesportstars.fr - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
-[info]   [24/26] watch.whaletvplus.com (en) - en:inwild.nl - Jan 2, 2027 (0 programs)
+[info]   [24/26] watch.whaletvplus.com (en) - en:tracesportstars.fr - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
-[info]   [25/26] watch.whaletvplus.com (en) - en:waterbear.ch - Jan 2, 2027 (0 programs)
+[info]   [25/26] watch.whaletvplus.com (en) - en:waterbear.ch - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
-[info]   [26/26] watch.whaletvplus.com (en) - en:waterbear.ch - Jan 1, 2027 (0 programs)
+[info]   [26/26] watch.whaletvplus.com (en) - en:waterbear.ch - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-watch.whaletvplus.com.xml"...
-[success]   done in 00h 00m 00s
+[success]   done in 00h 00m 01s
 
 == r0 wavve.com (1 channels)
 [info] starting...
@@ -416,9 +359,9 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] wavve.com (ko) - en:gsshop.kr - Jan 1, 2027 (0 programs)
+[info]   [1/2] wavve.com (ko) - en:gsshop.kr - Jan 2, 2027 (0 programs)
 [info]     ERR: Client network socket disconnected before secure TLS connection was established
-[info]   [2/2] wavve.com (ko) - en:gsshop.kr - Jan 2, 2027 (0 programs)
+[info]   [2/2] wavve.com (ko) - en:gsshop.kr - Jan 1, 2027 (0 programs)
 [info]     ERR: Client network socket disconnected before secure TLS connection was established
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r0-wavve.com.xml"...
 [success]   done in 00h 00m 00s
@@ -437,19 +380,19 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-chada.ma.xml"...
 [success]   done in 00h 00m 01s
 
-== r1 chaines-tv.orange.fr (4 channels)
-[info]   [4/8] chaines-tv.orange.fr (fr) - ar:arirangtv.kr - Jan 1, 2027 (0 programs)
+== r1 chaines-tv.orange.fr (3 channels)
+[info]   [2/6] chaines-tv.orange.fr (fr) - ar:arirangtv.kr - Jan 2, 2027 (0 programs)
 [info]     ERR: socket hang up
-[info]   [5/8] chaines-tv.orange.fr (fr) - ar:arirangtv.kr - Jan 2, 2027 (0 programs)
+[info]   [3/6] chaines-tv.orange.fr (fr) - ar:iqraaafricaeurope.sa - Jan 2, 2027 (0 programs)
 [info]     ERR: socket hang up
-[info]   [6/8] chaines-tv.orange.fr (fr) - ar:iqraaafricaeurope.sa - Jan 1, 2027 (0 programs)
+[info]   [4/6] chaines-tv.orange.fr (fr) - ar:iqraaafricaeurope.sa - Jan 1, 2027 (0 programs)
 [info]     ERR: socket hang up
-[info]   [7/8] chaines-tv.orange.fr (fr) - en:tracegospel.fr - Jan 1, 2027 (0 programs)
+[info]   [5/6] chaines-tv.orange.fr (fr) - en:iqraaafricaeurope.sa - Jan 2, 2027 (0 programs)
 [info]     ERR: socket hang up
-[info]   [8/8] chaines-tv.orange.fr (fr) - en:tracegospel.fr - Jan 2, 2027 (0 programs)
+[info]   [6/6] chaines-tv.orange.fr (fr) - en:iqraaafricaeurope.sa - Jan 1, 2027 (0 programs)
 [info]     ERR: socket hang up
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-chaines-tv.orange.fr.xml"...
-[success]   done in 00h 00m 00s
+[success]   done in 00h 00m 01s
 
 == r1 dens.tv (1 channels)
 [info] starting...
@@ -472,9 +415,9 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
 [info]   [8/10] distro.tv (en) - en:discoveringchina.cn - Jan 2, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
-[info]   [9/10] distro.tv (en) - en:jewishlifetelevision.us - Jan 1, 2027 (0 programs)
+[info]   [9/10] distro.tv (en) - en:jewishlifetelevision.us - Jan 2, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
-[info]   [10/10] distro.tv (en) - en:jewishlifetelevision.us - Jan 2, 2027 (0 programs)
+[info]   [10/10] distro.tv (en) - en:jewishlifetelevision.us - Jan 1, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-distro.tv.xml"...
 [success]   done in 00h 00m 00s
@@ -496,13 +439,13 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 == r1 m.tv.sms.cz (2 channels)
 
 [info]   [2/4] m.tv.sms.cz (pl) - en:belarus24.by - Jan 2, 2027 (0 programs)
-[info]     ERR: write EPROTO 007DEE7AA87F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
+[info]     ERR: write EPROTO 00DD4E32267F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
 
 [info]   [3/4] m.tv.sms.cz (cs) - en:superyachttv.mc - Jan 1, 2027 (0 programs)
-[info]     ERR: write EPROTO 007DEE7AA87F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
+[info]     ERR: write EPROTO 00DD4E32267F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
 
 [info]   [4/4] m.tv.sms.cz (cs) - en:superyachttv.mc - Jan 2, 2027 (0 programs)
-[info]     ERR: write EPROTO 007DEE7AA87F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
+[info]     ERR: write EPROTO 00DD4E32267F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
 
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-m.tv.sms.cz.xml"...
 [success]   done in 00h 00m 00s
@@ -514,40 +457,26 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] magticom.ge (ru) - en:davinci.de - Jan 1, 2027 (0 programs)
+[info]   [1/2] magticom.ge (en) - en:rt.ru - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 500
-[info]   [2/2] magticom.ge (ru) - en:davinci.de - Jan 2, 2027 (0 programs)
+[info]   [2/2] magticom.ge (en) - en:rt.ru - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 500
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-magticom.ge.xml"...
-[success]   done in 00h 00m 00s
+[success]   done in 00h 00m 01s
 
-== r1 meuguia.tv (2 channels)
-[info] starting...
-[info] loading channels...
-[info] found 2 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/4] meuguia.tv (pt) - en:tntlatinamerica.us - Jan 2, 2027 (0 programs)
-[info]   [2/4] meuguia.tv (pt) - en:tntlatinamerica.us - Jan 1, 2027 (0 programs)
-[info]   [3/4] meuguia.tv (pt) - en:discoverychannellatinamerica.us - Jan 1, 2027 (0 programs)
-[info]   [4/4] meuguia.tv (pt) - en:discoverychannellatinamerica.us - Jan 2, 2027 (0 programs)
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-meuguia.tv.xml"...
-[success]   done in 00h 00m 00s
-
-== r1 musor.tv (1 channels)
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/2] musor.tv (hu) - en:viasat2.hu - Jan 1, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   [2/2] musor.tv (hu) - en:viasat2.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
+== r1 musor.tv (3 channels)
+[info]   [2/6] musor.tv (hu) - en:viasat2.hu - Jan 2, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   [3/6] musor.tv (hu) - en:viasat3.hu - Jan 1, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   [4/6] musor.tv (hu) - en:viasat3.hu - Jan 2, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   [5/6] musor.tv (hu) - en:viasat6.hu - Jan 1, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   [6/6] musor.tv (hu) - en:viasat6.hu - Jan 2, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-musor.tv.xml"...
-[success]   done in 00h 00m 20s
+[success]   done in 00h 00m 00s
 
 == r1 mytelly.co.uk (1 channels)
 [info] starting...
@@ -577,58 +506,44 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-rotana.net.xml"...
 [success]   done in 00h 00m 06s
 
-== r1 sat.tv (19 channels)
-[info]   [34/38] sat.tv (en) - ar:wanasah.ae - Jan 2, 2027 (0 programs)
+== r1 sat.tv (20 channels)
+[info]   [36/40] sat.tv (en) - ar:wanasah.ae - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [35/38] sat.tv (ar) - en:dijlahtv.iq - Jan 1, 2027 (0 programs)
+[info]   [37/40] sat.tv (ar) - en:dijlahtv.iq - Jan 1, 2027 (0 programs)
+[info]   [37/40] sat.tv (ar) - en:dijlahtv.iq - Jan 1, 2027 (0 programs)
+[info]   [38/40] sat.tv (ar) - en:dijlahtv.iq - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [36/38] sat.tv (ar) - en:dijlahtv.iq - Jan 2, 2027 (0 programs)
+[info]   [39/40] sat.tv (ar) - en:tv2.dz - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [37/38] sat.tv (en) - en:mbcfm.ae - Jan 1, 2027 (0 programs)
-[info]   [37/38] sat.tv (en) - en:mbcfm.ae - Jan 1, 2027 (0 programs)
-[info]   [38/38] sat.tv (en) - en:mbcfm.ae - Jan 2, 2027 (0 programs)
+[info]   [40/40] sat.tv (ar) - en:tv2.dz - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-sat.tv.xml"...
-[success]   done in 00h 01m 54s
-
-== r1 siba.com.co (1 channels)
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/2] siba.com.co (es) - en:tntserieslatinamerica.us - Jan 1, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   [2/2] siba.com.co (es) - en:tntserieslatinamerica.us - Jan 2, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-siba.com.co.xml"...
-[success]   done in 00h 00m 20s
+[success]   done in 00h 02m 00s
 
 == r1 snrt.ma (2 channels)
 [info] creating queue...
 [info] run:
-[info]   [1/4] snrt.ma (ar) - ar:almaghribia.ma - Jan 1, 2027 (0 programs)
+[info]   [1/4] snrt.ma (ar) - ar:arryadia.ma - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [2/4] snrt.ma (ar) - ar:almaghribia.ma - Jan 2, 2027 (0 programs)
+[info]   [2/4] snrt.ma (ar) - ar:arryadia.ma - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [3/4] snrt.ma (ar) - ar:arryadia.ma - Jan 1, 2027 (0 programs)
+[info]   [3/4] snrt.ma (ar) - ar:almaghribia.ma - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [4/4] snrt.ma (ar) - ar:arryadia.ma - Jan 2, 2027 (0 programs)
+[info]   [4/4] snrt.ma (ar) - ar:almaghribia.ma - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-snrt.ma.xml"...
-[success]   done in 00h 00m 00s
+[success]   done in 00h 00m 01s
 
 == r1 streamingtvguides.com (2 channels)
 [info] creating queue...
 [info] run:
-[info]   [1/4] streamingtvguides.com (en) - ar:aghapytv.eg - Jan 2, 2027 (0 programs)
+[info]   [1/4] streamingtvguides.com (en) - ar:aljazeeramubasher.qa - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [2/4] streamingtvguides.com (en) - ar:aljazeeramubasher.qa - Jan 2, 2027 (0 programs)
+[info]   [2/4] streamingtvguides.com (en) - ar:aghapytv.eg - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [3/4] streamingtvguides.com (en) - ar:aljazeeramubasher.qa - Jan 1, 2027 (0 programs)
+[info]   [3/4] streamingtvguides.com (en) - ar:aghapytv.eg - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [4/4] streamingtvguides.com (en) - ar:aghapytv.eg - Jan 1, 2027 (0 programs)
+[info]   [4/4] streamingtvguides.com (en) - ar:aljazeeramubasher.qa - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-streamingtvguides.com.xml"...
 [success]   done in 00h 00m 00s
@@ -650,13 +565,13 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 == r1 tv.mail.ru (2 channels)
   status: 404
 }
-[info]   [1/4] tv.mail.ru (ru) - en:rtgtv.ru - Jan 2, 2027 (0 programs)
+[info]   [1/4] tv.mail.ru (ru) - en:a1.ru - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [2/4] tv.mail.ru (ru) - en:a1.ru - Jan 2, 2027 (0 programs)
+[info]   [2/4] tv.mail.ru (ru) - en:rtgtv.ru - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [3/4] tv.mail.ru (ru) - en:rtgtv.ru - Jan 1, 2027 (0 programs)
+[info]   [3/4] tv.mail.ru (ru) - en:a1.ru - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [4/4] tv.mail.ru (ru) - en:a1.ru - Jan 1, 2027 (0 programs)
+[info]   [4/4] tv.mail.ru (ru) - en:rtgtv.ru - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-tv.mail.ru.xml"...
 [success]   done in 00h 00m 01s
@@ -668,25 +583,11 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] tvireland.ie (en) - en:talktv.uk - Jan 2, 2027 (0 programs)
+[info]   [1/2] tvireland.ie (en) - en:talktv.uk - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [2/2] tvireland.ie (en) - en:talktv.uk - Jan 1, 2027 (0 programs)
+[info]   [2/2] tvireland.ie (en) - en:talktv.uk - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-tvireland.ie.xml"...
-[success]   done in 00h 00m 00s
-
-== r1 tvmusor.hu (2 channels)
-[info] creating queue...
-[info] run:
-[info]   [1/4] tvmusor.hu (hu) - en:viasat6.hu - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   [2/4] tvmusor.hu (hu) - en:viasat3.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   [3/4] tvmusor.hu (hu) - en:viasat6.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   [4/4] tvmusor.hu (hu) - en:viasat3.hu - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-tvmusor.hu.xml"...
 [success]   done in 00h 00m 00s
 
 == r1 tvtv.us (3 channels)
@@ -698,7 +599,7 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info]     ERR: Request failed with status code 404
 [info]   [5/6] tvtv.us (en) - en:thewordnetwork.us - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [6/6] tvtv.us (en) - en:ontv4u.us - Jan 2, 2027 (0 programs)
+[info]   [6/6] tvtv.us (en) - en:thewordnetwork.us - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-tvtv.us.xml"...
 [success]   done in 00h 00m 00s
@@ -715,7 +616,7 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info]   [1/2] vidio.com (id) - ar:makkahtv.sa - Jan 1, 2027 (0 programs)
 [info]   [2/2] vidio.com (id) - ar:makkahtv.sa - Jan 2, 2027 (0 programs)
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-vidio.com.xml"...
-[success]   done in 00h 00m 00s
+[success]   done in 00h 00m 01s
 
 == r1 watch.whaletvplus.com (1 channels)
 [info] starting...
@@ -731,40 +632,26 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r1-watch.whaletvplus.com.xml"...
 [success]   done in 00h 00m 00s
 
-== r2 chaines-tv.orange.fr (4 channels)
-[info]   [4/8] chaines-tv.orange.fr (fr) - ar:alresalah.sa - Jan 1, 2027 (0 programs)
-[info]     ERR: socket hang up
-[info]   [5/8] chaines-tv.orange.fr (fr) - ar:rotanaclip.sa - Jan 2, 2027 (0 programs)
-[info]     ERR: socket hang up
-[info]   [6/8] chaines-tv.orange.fr (fr) - ar:alresalah.sa - Jan 2, 2027 (0 programs)
-[info]     ERR: socket hang up
-[info]   [7/8] chaines-tv.orange.fr (fr) - ar:tv2.dz - Jan 1, 2027 (0 programs)
+== r2 chaines-tv.orange.fr (5 channels)
+[info]   [6/10] chaines-tv.orange.fr (fr) - ar:rotanamusic.sa - Jan 1, 2027 (0 programs)
 [info]     ERR: read ECONNRESET
-[info]   [8/8] chaines-tv.orange.fr (fr) - ar:tv2.dz - Jan 2, 2027 (0 programs)
+[info]   [7/10] chaines-tv.orange.fr (fr) - ar:tv2.dz - Jan 1, 2027 (0 programs)
+[info]     ERR: socket hang up
+[info]   [8/10] chaines-tv.orange.fr (fr) - ar:tv2.dz - Jan 2, 2027 (0 programs)
+[info]     ERR: socket hang up
+[info]   [9/10] chaines-tv.orange.fr (fr) - en:tv2.dz - Jan 1, 2027 (0 programs)
+[info]     ERR: socket hang up
+[info]   [10/10] chaines-tv.orange.fr (fr) - en:tv2.dz - Jan 2, 2027 (0 programs)
 [info]     ERR: socket hang up
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-chaines-tv.orange.fr.xml"...
-[success]   done in 00h 00m 00s
-
-== r2 dens.tv (1 channels)
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/2] dens.tv (id) - ar:alquranalkareemtv.sa - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 403
-[info]   [2/2] dens.tv (id) - ar:alquranalkareemtv.sa - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 403
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-dens.tv.xml"...
 [success]   done in 00h 00m 01s
 
 == r2 distro.tv (8 channels)
-[info]   [12/16] distro.tv (en) - en:stingrayrememberthe80s.ca - Jan 2, 2027 (0 programs)
+[info]   [12/16] distro.tv (en) - en:stingrayrememberthe80s.ca - Jan 1, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
-[info]   [13/16] distro.tv (en) - en:watchitscream.us - Jan 1, 2027 (0 programs)
+[info]   [13/16] distro.tv (en) - en:watchitscream.us - Jan 2, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
-[info]   [14/16] distro.tv (en) - en:watchitscream.us - Jan 2, 2027 (0 programs)
+[info]   [14/16] distro.tv (en) - en:watchitscream.us - Jan 1, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
 [info]   [15/16] distro.tv (en) - en:xfctv.us - Jan 1, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
@@ -778,123 +665,53 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] m.tv.sms.cz (cs) - en:viasat2.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: write EPROTO 00EDCBB7DE7F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
+[info]   [1/2] m.tv.sms.cz (cs) - en:viasat2.hu - Jan 1, 2027 (0 programs)
+[info]     ERR: write EPROTO 004DF3E25B7F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
 
-[info]   [2/2] m.tv.sms.cz (cs) - en:viasat2.hu - Jan 1, 2027 (0 programs)
-[info]     ERR: write EPROTO 00EDCBB7DE7F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
+[info]   [2/2] m.tv.sms.cz (cs) - en:viasat2.hu - Jan 2, 2027 (0 programs)
+[info]     ERR: write EPROTO 004DF3E25B7F0000:error:0A000172:SSL routines:tls12_check_peer_sigalg:wrong signature type:../deps/openssl/openssl/ssl/t1_lib.c:2729:
 
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-m.tv.sms.cz.xml"...
 [success]   done in 00h 00m 00s
 
-== r2 magticom.ge (1 channels)
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
+== r2 sat.tv (2 channels)
 [info] creating queue...
 [info] run:
-[info]   [1/2] magticom.ge (en) - en:rt.ru - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 500
-[info]   [2/2] magticom.ge (en) - en:rt.ru - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 500
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-magticom.ge.xml"...
-[success]   done in 00h 00m 00s
-
-== r2 mi.tv (1 channels)
-> node -r @swc-node/register scripts/commands/epg/grab.ts --channels=/home/runner/work/qanawati-guide/qanawati-guide/lists2/mi.tv.channels.xml --output=/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-mi.tv.xml --days=2 --maxConnec
-
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/2] mi.tv (pt) - en:tntserieslatinamerica.us - Jan 2, 2027 (0 programs)
-[info]   [2/2] mi.tv (pt) - en:tntserieslatinamerica.us - Jan 1, 2027 (0 programs)
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-mi.tv.xml"...
-[success]   done in 00h 00m 00s
-
-== r2 musor.tv (2 channels)
-[info] creating queue...
-[info] run:
-[info]   [1/4] musor.tv (hu) - en:viasat3.hu - Jan 1, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   [2/4] musor.tv (hu) - en:viasat3.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   [3/4] musor.tv (hu) - en:viasat6.hu - Jan 1, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   [4/4] musor.tv (hu) - en:viasat6.hu - Jan 2, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-musor.tv.xml"...
-[success]   done in 00h 00m 20s
-
-== r2 sat.tv (3 channels)
-[info]   [2/6] sat.tv (en) - ar:aljazeeramubasher.qa - Jan 2, 2027 (0 programs)
+[info]   [1/4] sat.tv (en) - ar:aljazeeramubasher.qa - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [3/6] sat.tv (en) - ar:syriatv.sy - Jan 1, 2027 (0 programs)
+[info]   [2/4] sat.tv (en) - ar:aljazeeramubasher.qa - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [4/6] sat.tv (en) - ar:syriatv.sy - Jan 2, 2027 (0 programs)
+[info]   [3/4] sat.tv (en) - ar:syriatv.sy - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [5/6] sat.tv (ar) - en:tv2.dz - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 403
-[info]   [6/6] sat.tv (ar) - en:tv2.dz - Jan 2, 2027 (0 programs)
+[info]   [4/4] sat.tv (en) - ar:syriatv.sy - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-sat.tv.xml"...
-[success]   done in 00h 00m 18s
+[success]   done in 00h 00m 12s
 
-== r2 siba.com.co (1 channels)
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
+== r2 tvprofil.com (2 channels)
 [info] creating queue...
 [info] run:
-[info]   [1/2] siba.com.co (es) - en:tntlatinamerica.us - Jan 1, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   [2/2] siba.com.co (es) - en:tntlatinamerica.us - Jan 2, 2027 (0 programs)
-[info]     ERR: timeout of 20000ms exceeded
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-siba.com.co.xml"...
-[success]   done in 00h 00m 20s
-
-== r2 turksatkablo.com.tr (1 channels)
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/2] turksatkablo.com.tr (tr) - en:davinci.de - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   [2/2] turksatkablo.com.tr (tr) - en:davinci.de - Jan 1, 2027 (0 programs)
-[info]     ERR: Request failed with status code 404
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-turksatkablo.com.tr.xml"...
-[success]   done in 00h 00m 01s
-
-== r2 tvprofil.com (1 channels)
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/2] tvprofil.com (hr) - ar:france24.fr - Jan 1, 2027 (0 programs)
+[info]   [1/4] tvprofil.com (hr) - en:viasat6.hu - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [2/2] tvprofil.com (hr) - ar:france24.fr - Jan 2, 2027 (0 programs)
+[info]   [2/4] tvprofil.com (hr) - en:viasat3.hu - Jan 1, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   [3/4] tvprofil.com (hr) - en:viasat6.hu - Jan 2, 2027 (0 programs)
+[info]     ERR: Request failed with status code 403
+[info]   [4/4] tvprofil.com (hr) - en:viasat3.hu - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-tvprofil.com.xml"...
 [success]   done in 00h 00m 00s
 
 == r2 tvtv.us (7 channels)
-[info]   [10/14] tvtv.us (en) - en:stingraynothinbut90s.ca - Jan 2, 2027 (0 programs)
+[info]   [10/14] tvtv.us (en) - en:stingrayflashback70s.ca - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [11/14] tvtv.us (en) - en:stingraypopadult.ca - Jan 1, 2027 (0 programs)
+[info]   [11/14] tvtv.us (en) - en:stingraypopadult.ca - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [12/14] tvtv.us (en) - en:stingraysmoothjazz.ca - Jan 2, 2027 (0 programs)
+[info]   [12/14] tvtv.us (en) - en:stingraysmoothjazz.ca - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [13/14] tvtv.us (en) - en:stingraypopadult.ca - Jan 2, 2027 (0 programs)
+[info]   [13/14] tvtv.us (en) - en:stingraypopadult.ca - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [14/14] tvtv.us (en) - en:stingraysmoothjazz.ca - Jan 1, 2027 (0 programs)
+[info]   [14/14] tvtv.us (en) - en:stingraysmoothjazz.ca - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-tvtv.us.xml"...
 [success]   done in 00h 00m 00s
@@ -906,23 +723,23 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] vidio.com (id) - en:africanewsenglish.fr - Jan 1, 2027 (0 programs)
+[info]   [1/2] vidio.com (id) - en:africanewsenglish.fr - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [2/2] vidio.com (id) - en:africanewsenglish.fr - Jan 2, 2027 (0 programs)
+[info]   [2/2] vidio.com (id) - en:africanewsenglish.fr - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-vidio.com.xml"...
 [success]   done in 00h 00m 01s
 
-== r2 watch.whaletvplus.com (3 channels)
-[info]   [2/6] watch.whaletvplus.com (en) - en:stingraythespa.ca - Jan 1, 2027 (0 programs)
+== r2 watch.whaletvplus.com (2 channels)
+[info] creating queue...
+[info] run:
+[info]   [1/4] watch.whaletvplus.com (en) - en:stingraythespa.ca - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
-[info]   [3/6] watch.whaletvplus.com (de) - en:naruto.us - Jan 2, 2027 (0 programs)
+[info]   [2/4] watch.whaletvplus.com (en) - en:stingraythespa.ca - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
-[info]   [4/6] watch.whaletvplus.com (en) - en:weatherspy.us - Jan 1, 2027 (0 programs)
+[info]   [3/4] watch.whaletvplus.com (en) - en:weatherspy.us - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
-[info]   [5/6] watch.whaletvplus.com (en) - en:stingraythespa.ca - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 401
-[info]   [6/6] watch.whaletvplus.com (en) - en:weatherspy.us - Jan 2, 2027 (0 programs)
+[info]   [4/4] watch.whaletvplus.com (en) - en:weatherspy.us - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r2-watch.whaletvplus.com.xml"...
 [success]   done in 00h 00m 00s
@@ -934,33 +751,19 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] chaines-tv.orange.fr (fr) - ar:arryadia.ma - Jan 1, 2027 (0 programs)
+[info]   [1/2] chaines-tv.orange.fr (fr) - ar:arryadia.ma - Jan 2, 2027 (0 programs)
 [info]     ERR: socket hang up
-[info]   [2/2] chaines-tv.orange.fr (fr) - ar:arryadia.ma - Jan 2, 2027 (0 programs)
+[info]   [2/2] chaines-tv.orange.fr (fr) - ar:arryadia.ma - Jan 1, 2027 (0 programs)
 [info]     ERR: socket hang up
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r3-chaines-tv.orange.fr.xml"...
 [success]   done in 00h 00m 00s
 
-== r3 cubmu.com (1 channels)
-> node -r @swc-node/register scripts/commands/epg/grab.ts --channels=/home/runner/work/qanawati-guide/qanawati-guide/lists3/cubmu.com.channels.xml --output=/home/runner/work/qanawati-guide/qanawati-guide/guides/r3-cubmu.com.xml --days=2 --m
-
-[info] starting...
-[info] loading channels...
-[info] found 1 channel(s)
-[info] loading api data...
-[info] creating queue...
-[info] run:
-[info]   [1/2] cubmu.com (id) - ar:alquranalkareemtv.sa - Jan 1, 2027 (0 programs)
-[info]   [2/2] cubmu.com (id) - ar:alquranalkareemtv.sa - Jan 2, 2027 (0 programs)
-[info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r3-cubmu.com.xml"...
-[success]   done in 00h 00m 02s
-
 == r3 distro.tv (2 channels)
 [info] creating queue...
 [info] run:
-[info]   [1/4] distro.tv (en) - en:stingrayflashback70s.ca - Jan 1, 2027 (0 programs)
+[info]   [1/4] distro.tv (en) - en:stingrayflashback70s.ca - Jan 2, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
-[info]   [2/4] distro.tv (en) - en:stingrayflashback70s.ca - Jan 2, 2027 (0 programs)
+[info]   [2/4] distro.tv (en) - en:stingrayflashback70s.ca - Jan 1, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
 [info]   [3/4] distro.tv (en) - en:stingraypopadult.ca - Jan 1, 2027 (0 programs)
 [info]     ERR: getaddrinfo ENOTFOUND tv.jsrdn.com
@@ -990,37 +793,37 @@ r3-watch.whaletvplus.com: 6x Request failed with status code 401
 [info] loading api data...
 [info] creating queue...
 [info] run:
-[info]   [1/2] teleboy.ch (de) - en:naruto.us - Jan 1, 2027 (0 programs)
+[info]   [1/2] teleboy.ch (ar) - ar:bbcarabic.uk - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [2/2] teleboy.ch (de) - en:naruto.us - Jan 2, 2027 (0 programs)
+[info]   [2/2] teleboy.ch (ar) - ar:bbcarabic.uk - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r3-teleboy.ch.xml"...
 [success]   done in 00h 00m 00s
 
-== r3 tvtv.us (7 channels)
-[info]   [10/14] tvtv.us (en) - en:stingraynaturescape.ca - Jan 2, 2027 (0 programs)
+== r3 tvtv.us (6 channels)
+[info]   [8/12] tvtv.us (en) - en:stingrayhotcountry.ca - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [11/14] tvtv.us (en) - ar:alresalah.sa - Jan 1, 2027 (0 programs)
+[info]   [9/12] tvtv.us (en) - en:stingraysoulstorm.ca - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [12/14] tvtv.us (en) - en:stingraysoulstorm.ca - Jan 2, 2027 (0 programs)
+[info]   [10/12] tvtv.us (en) - en:weathernation.us - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [13/14] tvtv.us (en) - en:weathernation.us - Jan 1, 2027 (0 programs)
+[info]   [11/12] tvtv.us (en) - en:stingraysoulstorm.ca - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
-[info]   [14/14] tvtv.us (en) - en:weathernation.us - Jan 2, 2027 (0 programs)
+[info]   [12/12] tvtv.us (en) - en:weathernation.us - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 404
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r3-tvtv.us.xml"...
 [success]   done in 00h 00m 00s
 
-== r3 watch.whaletvplus.com (3 channels)
-[info]   [2/6] watch.whaletvplus.com (es) - ar:france24.fr - Jan 2, 2027 (0 programs)
+== r3 watch.whaletvplus.com (2 channels)
+[info] creating queue...
+[info] run:
+[info]   [1/4] watch.whaletvplus.com (en) - en:stingrayeasylistening.ca - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
-[info]   [3/6] watch.whaletvplus.com (en) - en:stingrayeasylistening.ca - Jan 1, 2027 (0 programs)
+[info]   [2/4] watch.whaletvplus.com (en) - en:stingrayeasylistening.ca - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
-[info]   [4/6] watch.whaletvplus.com (en) - en:stingraysmoothjazz.ca - Jan 1, 2027 (0 programs)
+[info]   [3/4] watch.whaletvplus.com (en) - en:stingraysmoothjazz.ca - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
-[info]   [5/6] watch.whaletvplus.com (en) - en:stingrayeasylistening.ca - Jan 2, 2027 (0 programs)
-[info]     ERR: Request failed with status code 401
-[info]   [6/6] watch.whaletvplus.com (en) - en:stingraysmoothjazz.ca - Jan 2, 2027 (0 programs)
+[info]   [4/4] watch.whaletvplus.com (en) - en:stingraysmoothjazz.ca - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 401
 [info]   saving to "/home/runner/work/qanawati-guide/qanawati-guide/guides/r3-watch.whaletvplus.com.xml"...
 [success]   done in 00h 00m 00s
